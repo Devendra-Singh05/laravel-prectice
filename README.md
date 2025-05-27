@@ -453,3 +453,23 @@ public function students() {
 | Many to Many | Student ↔ Course   | `course_student.student_id`, `course_student.course_id` | `belongsToMany()` in both models                 |
 
 ---
+
+# Task Assign
+
+|   # | Entity 1       | Entity 2         | Real-life Relation               |          |
+| --: | -------------- | ---------------- | -------------------------------- | -------- |
+|   1 | User           | Profile          | Har user ka ek profile hota hai  |          |
+|   2 | Student        | ReportCard       | Har student ka ek hi report card | Garvit   |
+|   3 | Employee       | AadhaarCard      | Har employee ka ek Aadhaar card  | Ganesh   |
+|   4 | Car            | Engine           | Har car ka ek hi engine          | Arnav    |
+|   5 | Person         | Passport         | Har person ka ek hi passport     | harsh    |
+|   6 | Mobile         | SIM Card         | Har mobile me ek sim (eSIM)      | Harshita |
+|   7 | House          | ElectricityMeter | Har ghar ka ek meter             | Nidhi    |
+|   8 | Voter          | VoterID          | Har voter ka ek ID               | Hemraj   |
+|   9 | Laptop         | SerialNumber     | Har laptop ka ek serial number   | Mrinal   |
+|  10 | Country        | PrimeMinister    | Har country ka ek PM (at a time) | Bhawna   |
+|  11 | Book           | CoverPage        | Har book ka ek cover             | Chelsi   |
+|  12 | User           | Wallet           | Har user ka ek wallet            | Maan     |
+|  13 | Doctor         | CabinRoom        | Har doctor ka ek fixed room      | Hemant   |
+|  14 | YouTubeChannel | ChannelLogo      | Ek channel ka ek logo            |          |
+|  15 | Bike           | RC               | Har bike ki ek RC hoti hai       | Yogesh   |
